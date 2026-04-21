@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.css": "/static/css/main.9ece5409.css",
-    "main.js": "/static/js/main.f5af5ea9.js",
-    "index.html": "/index.html",
-    "main.9ece5409.css.map": "/static/css/main.9ece5409.css.map",
-    "main.f5af5ea9.js.map": "/static/js/main.f5af5ea9.js.map"
+    "main.css": "/kharus-klev/static/css/main.9ece5409.css",
+    "main.js": "/kharus-klev/static/js/main.f5af5ea9.js",
+    "index.html": "/kharus-klev/index.html",
+    "main.9ece5409.css.map": "/kharus-klev/static/css/main.9ece5409.css.map",
+    "main.f5af5ea9.js.map": "/kharus-klev/static/js/main.f5af5ea9.js.map"
   },
   "entrypoints": [
     "static/css/main.9ece5409.css",
